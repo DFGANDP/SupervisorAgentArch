@@ -1,0 +1,10 @@
+.venv
+.env
+app/.idea
+.idea
+app/.chroma_pdf_market
+**/__pycache__/
+app/vectorstore/query_steam_example.py
+AGENTS.md
+oldAgentsold.txt
+test_input.txt
